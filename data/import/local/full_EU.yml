@@ -2,7 +2,7 @@
 version: 0
 
 actions:
-#1. Commerce Setup import
+  #1. Commerce Setup import
   - data_entity: store
     source: data/import/common/EU/store.csv
   - data_entity: currency
@@ -65,8 +65,7 @@ actions:
   - data_entity: payment-method-store
     source: data/import/common/DE/payment_method_store.csv
 
-
-#2. Catalog Setup import
+  #2. Catalog Setup import
   - data_entity: category-template
     source: data/import/common/common/category_template.csv
   - data_entity: category
@@ -103,8 +102,7 @@ actions:
   - data_entity: product-abstract-store
     source: data/import/common/DE/product_abstract_store.csv
 
-
-#3. Merchandising Setup import
+  #3. Merchandising Setup import
   - data_entity: discount
     source: data/import/common/common/discount.csv
   - data_entity: discount-voucher
@@ -147,8 +145,7 @@ actions:
   - data_entity: product-label-store
     source: data/import/common/DE/product_label_store.csv
 
-
-#4. Special Product Types Setup import
+  #4. Special Product Types Setup import
   - data_entity: product-option
     source: data/import/common/common/product_option.csv
   - data_entity: product-option-price
@@ -172,8 +169,7 @@ actions:
   - data_entity: configurable-bundle-template-image
     source: data/import/common/common/configurable_bundle_template_image.csv
 
-
-#5. Content Management Setup import
+  #5. Content Management Setup import
   - data_entity: navigation
     source: data/import/common/common/navigation.csv
   - data_entity: content-banner
@@ -207,7 +203,12 @@ actions:
   - data_entity: navigation-node
     source: data/import/common/common/navigation_node.csv
 
-
-#6. Miscellaneous Setup import
+  #6. Miscellaneous Setup import
   - data_entity: mime-type
     source: data/import/common/common/mime_type.csv
+
+  #7. Antelope
+  - data_entity: antelope
+    source: data/import/local/common/antelope.csv
+  - data_entity: antelope-location
+    source: data/import/local/common/antelope_location.csv
