@@ -304,6 +304,7 @@ class DataImportDependencyProvider extends SprykerDataImportDependencyProvider
             new CategoryStoreDataImportPlugin(),
             new ProductConfigurationDataImportPlugin(),
             new AntelopeDataImportPlugin(),
+            new AntelopeLocationDataImportPlugin(),
         ];
     }
 

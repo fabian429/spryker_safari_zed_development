@@ -208,7 +208,7 @@ actions:
     source: data/import/common/common/mime_type.csv
 
   #7. Antelope
-  - data_entity: antelope
-    source: data/import/local/common/antelope.csv
   - data_entity: antelope-location
     source: data/import/local/common/antelope_location.csv
+  - data_entity: antelope
+    source: data/import/local/common/antelope.csv
