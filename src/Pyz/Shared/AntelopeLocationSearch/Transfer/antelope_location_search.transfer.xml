@@ -1,0 +1,29 @@
+<?xml version="1.0"?>
+<transfers xmlns="spryker:transfer-01"
+           xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+           xsi:schemaLocation="spryker:transfer-01 http://static.spryker.com/transfer-01.xsd">
+
+    <transfer name="AntelopeLocation">
+        <property name="idAntelopeLocation" type="int"/>
+        <property name="locationName" type="string"/>
+        <property name="latitude" type="float"/>
+        <property name="longitude" type="float"/>
+    </transfer>
+
+    <transfer name="AntelopeLocationSearch">
+        <property name="idAntelopeLocationSearch" type="int"/>
+        <property name="fkAntelopeLocation" type="int"/>
+        <property name="data" type="array" singular="data"/>
+        <property name="key" type="string"/>
+        <property name="createdAt" type="string"/>
+        <property name="updatedAt" type="string"/>
+    </transfer>
+    <transfer name="AntelopeLocationCriteria">
+        <property name="idsAntelopeLocation" type="array"/>
+    </transfer>
+
+    <transfer name="AntelopeLocationSearchCriteria">
+        <property name="fksAntelopeLocation" singular="fkAntelopeLocation" type="array"/>
+    </transfer>
+
+</transfers>
