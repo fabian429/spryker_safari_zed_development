@@ -16,6 +16,9 @@
             <reference foreign="id_antelope_location" local="fk_antelope_location"/>
         </foreign-key>
         <id-method-parameter value="pyz_antelope_pk_seq"/>
+        <behavior name="event">
+            <parameter name="pyz_antelope_all" column="*"/>
+        </behavior>
     </table>
     <table name="pyz_antelope_location" idMethod="native" allowPkInsert="true"
            phpName="PyzAntelopeLocation">
